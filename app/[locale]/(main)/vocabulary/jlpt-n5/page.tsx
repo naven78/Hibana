@@ -1,0 +1,1 @@
+import { VocabMenu } from '@/widgets'; export default function Page(){return <VocabMenu fixedCollection="n5" hideUnitSelector/>}

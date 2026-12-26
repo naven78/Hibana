@@ -1,0 +1,1 @@
+import { KanjiMenu } from '@/widgets'; export default function Page(){return <KanjiMenu fixedCollection="n2" hideUnitSelector/>}

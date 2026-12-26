@@ -1,0 +1,1 @@
+import { KanaMenu } from '@/widgets';export default function Page(){return <KanaMenu filter="hiragana"/>}

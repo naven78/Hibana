@@ -1,0 +1,2 @@
+const fs=require('fs'),root=require('path').resolve(process.argv[2]||'.'),dir=__dirname+'/';
+require('esbuild').buildSync({stdin:{contents:fs.readFileSync(dir+'Overlay.tsx','utf8'),resolveDir:root,loader:'tsx'},alias:{'hibana-lens':dir+'lens.mjs','@/features/Preferences':dir+'theme.js','@':root},bundle:true,target:'chrome80',jsx:'automatic',outfile:dir+'overlay.js',minify:true,define:{'process.env.HIBANA_PUBLIC_APK':JSON.stringify(process.env.HIBANA_PUBLIC_APK||''),'process.env.NODE_ENV':'"production"'}})

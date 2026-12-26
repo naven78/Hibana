@@ -1,0 +1,2 @@
+const termsOfService = "Hibana / Usage and license\n\nHibana is distributed under GNU AGPL-3.0; see the LICENSE and third-party notices in the source repository. Third-party dictionaries and other data retain their respective licenses. Use data that you have permission to use. See https://github.com/naven78/Hibana for source and notices. The software is provided without warranty as described in the license.";
+export default termsOfService;

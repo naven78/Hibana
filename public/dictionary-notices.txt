@@ -1,0 +1,7 @@
+# Dictionary data in the public Android release
+
+Jitendex.org [2026-11-23], © Stephen Kraus 2023–2026, Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). Source https://jitendex.org/ and license/third-party data https://jitendex.org/pages/legal.html. JMdict/EDICT data: Electronic Dictionary Research and Development Group (https://www.edrdg.org/edrdg/licence.html). Example sentences: Tatoeba contributors, CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/; https://tatoeba.org/). Only text definitions, readings, and tags are converted to simplified SQLite records; no source audio/images are included.
+
+JLPT level tags, © Stephen Kraus 2021–2025, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), source https://github.com/stephenmk/yomitan-jlpt-vocab. JLPT lists by Jonathan Waller (https://www.tanos.co.uk/jlpt/), available under CC BY as described by the upstream project. Frequency records were converted to SQLite text labels. The converted Jitendex/JLPT data remains CC BY-SA 4.0.
+
+The public APK does not include a Mazii dictionary, private dictionary data, Lens API configuration, or a signing key. Use the application's dictionary import feature for personal dictionaries you have permission to use. Google Lens is not configured in this public build. The application source is AGPL-3.0; see LICENSE and NOTICE for additional third-party notices.

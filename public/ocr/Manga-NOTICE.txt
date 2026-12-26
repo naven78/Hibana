@@ -1,0 +1,2 @@
+PP-OCRv6 Manga v0.3 by Kellenok. Apache-2.0 (see PaddleOCR-LICENSE.txt). Original ONNX weights; ppocrv6_dict.txt converted to JSON with CTC blank and space.
+https://huggingface.co/Kellenok/PP-OCRv6_manga/tree/d65838996a00ef6b1c73ca3a700d7a8c5fbbef8a

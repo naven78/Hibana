@@ -1,0 +1,1 @@
+export const useThemePreferences=()=>({furiganaEnabled:true})

@@ -1,0 +1,2 @@
+const privacyPolicy = "Hibana / Privacy\n\nLearning progress, notes, preferences and imported dictionaries are stored locally by the app. Internet-dependent features may contact their configured providers: in particular, online OCR with Google Lens sends the selected image after confirmation. The public source repository does not contain your local dictionaries or personal learning data. For questions about this build, see https://github.com/naven78/Hibana/issues.";
+export default privacyPolicy;

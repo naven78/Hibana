@@ -1,0 +1,3 @@
+KANJIDIC2 data: Electronic Dictionary Research and Development Group, CC BY-SA 4.0, https://www.edrdg.org/edrdg/licence.html
+Stroke paths, numbers and component data: KanjiVG r20250816, Ulrich Apel and contributors, CC BY-SA 3.0, https://kanjivg.tagaini.net/
+Derived compact JSON index. Vietnamese glossary and readings come from the locally supplied Mazii (Vietnamese) Yomitan dictionary. JLPT labels are from KanaDojo study sets.
